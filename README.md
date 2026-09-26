@@ -1,8 +1,8 @@
-# 🏫 Sistema de Gestão de Informação — Escola de Autismo "Haydée Santamaría Cuadrado"
+#  Sistema de Gestão de Informação — Escola de Autismo "Haydée Santamaría Cuadrado"
 
 Sistema web desenvolvido como parte do Trabalho de Diploma do curso de **Engenharia Informática**, com o objetivo de contribuir para a melhoria da gestão das informações pedagógicas, administrativas e de acompanhamento dos estudantes da Escola de Autismo **"Haydée Santamaría Cuadrado"**, em Holguín, Cuba.
 
-## 📌 Sobre o projeto
+##  Sobre o projeto
 
 O sistema foi desenvolvido para centralizar e organizar informações que anteriormente poderiam ser gerenciadas por meio de documentos físicos, planilhas e arquivos digitais separados.
 
@@ -12,7 +12,7 @@ O projeto possui uma arquitetura separada entre **frontend e backend**, com comu
 
 ---
 
-## 🎯 Objetivo
+##  Objetivo
 
 Desenvolver uma ferramenta informática que contribua para melhorar a **gestão da informação docente** na Escola de Autismo "Haydée Santamaría Cuadrado".
 
@@ -30,9 +30,9 @@ O sistema busca facilitar:
 
 ---
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 
-### 👤 Autenticação e usuários
+###  Autenticação e usuários
 
 * Login de usuários;
 * Cadastro de usuários;
@@ -49,7 +49,7 @@ O sistema trabalha principalmente com os papéis:
 
 ---
 
-### 👨‍🎓 Gestão de estudantes
+###  Gestão de estudantes
 
 * Cadastro de estudantes;
 * Consulta da lista de estudantes;
@@ -63,7 +63,7 @@ O sistema trabalha principalmente com os papéis:
 
 ---
 
-### 📋 Expediente do estudante
+###  Expediente do estudante
 
 O expediente individual permite visualizar diferentes informações relacionadas ao estudante, incluindo:
 
@@ -76,7 +76,7 @@ O expediente individual permite visualizar diferentes informações relacionadas
 
 ---
 
-### 📊 Avaliações e acompanhamento
+###  Avaliações e acompanhamento
 
 O sistema permite registrar avaliações relacionadas aos estudantes, incluindo:
 
@@ -90,7 +90,7 @@ As avaliações podem ser consultadas dentro do expediente individual do estudan
 
 ---
 
-### 🧠 Instrumento IDEA / PEI
+###  Instrumento IDEA / PEI
 
 O sistema possui um módulo destinado à avaliação através do **Inventário IDEA**, integrado ao acompanhamento dos estudantes.
 
@@ -122,7 +122,7 @@ O instrumento contempla áreas relacionadas a:
 
 ---
 
-### 👩‍🏫 Gestão de docentes
+###  Gestão de docentes
 
 O sistema permite:
 
@@ -135,13 +135,13 @@ O sistema permite:
 
 ---
 
-### 🏫 Gestão de grupos
+### Gestão de grupos
 
 Permite administrar informações relacionadas aos grupos da instituição, incluindo cadastro, consulta, edição e exclusão.
 
 ---
 
-### 👨‍👩‍👧 Escola Familiar
+###  Escola Familiar
 
 Módulo destinado ao registro das atividades realizadas com familiares, permitindo registrar informações como:
 
@@ -154,7 +154,7 @@ Módulo destinado ao registro das atividades realizadas com familiares, permitin
 
 ---
 
-### 🛠️ Oficinas metodológicas
+###  Oficinas metodológicas
 
 Permite registrar e administrar oficinas metodológicas realizadas na instituição, incluindo:
 
@@ -166,7 +166,7 @@ Permite registrar e administrar oficinas metodológicas realizadas na instituiç
 
 ---
 
-### 📈 Relatórios e estatísticas
+###  Relatórios e estatísticas
 
 O sistema apresenta informações estatísticas utilizando gráficos para facilitar a visualização dos dados cadastrados.
 
@@ -180,7 +180,7 @@ A visualização dos gráficos é realizada utilizando **Recharts**.
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 O projeto está organizado em duas partes principais:
 
@@ -239,7 +239,7 @@ O backend disponibiliza uma API REST para comunicação com o frontend e gerenci
 
 ---
 
-## 🗄️ Banco de dados
+##  Banco de dados
 
 O sistema utiliza **PostgreSQL** como sistema gerenciador de banco de dados.
 
@@ -264,7 +264,7 @@ A aplicação realiza a sincronização dos modelos com o banco de dados atravé
 
 ---
 
-## 🔌 API REST
+##  API REST
 
 O backend organiza os recursos através de diferentes endpoints:
 
@@ -284,7 +284,7 @@ Esses endpoints permitem realizar operações de consulta e gerenciamento dos di
 
 ---
 
-## 🔐 Segurança
+##  Segurança
 
 Entre os mecanismos implementados no projeto estão:
 
@@ -296,7 +296,7 @@ Entre os mecanismos implementados no projeto estão:
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 ### Frontend
 
@@ -329,7 +329,7 @@ Entre os mecanismos implementados no projeto estão:
 
 ---
 
-## 🚀 Como executar o projeto
+##  Como executar o projeto
 
 ### 1. Clonar o repositório
 
@@ -393,7 +393,7 @@ O Vite disponibilizará a aplicação no endereço indicado pelo terminal.
 
 ---
 
-## 📚 Contexto acadêmico
+##  Contexto acadêmico
 
 Este sistema foi desenvolvido como parte do Trabalho de Diploma:
 
@@ -413,7 +413,7 @@ Desenvolver uma ferramenta informática que contribua para melhorar a gestão da
 
 ---
 
-## 👩‍💻 Desenvolvedora
+##  Desenvolvedora
 
 **Ivett María Navas Guerrero**
 
@@ -431,10 +431,10 @@ Conhecimentos em:
 * Desenvolvimento de APIs REST;
 * Desenvolvimento frontend e backend.
 
-📍 Curitiba, Paraná, Brasil
+ Curitiba, Paraná, Brasil
 
 ---
 
-## 📄 Licença
+##  Licença
 
 Projeto desenvolvido para fins acadêmicos.
